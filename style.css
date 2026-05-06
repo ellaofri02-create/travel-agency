@@ -1,0 +1,257 @@
+bbody {
+  font-family: 'Heebo', sans-serif;
+  margin: 0;
+  background-color: #f5f7fa;
+  color: #333;
+  direction: rtl;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+header {
+  background-color: #0077b6;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.6rem;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+  color: #caf0f8;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(rgba(0, 119, 182, 0.6), rgba(0, 119, 182, 0.6)),
+    url('[images.unsplash.com](https://images.unsplash.com/photo-1507525428034-b723cf961d3e)') center/cover;
+  color: white;
+  text-align: center;
+  padding: 6rem 1rem;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background-color: #00b4d8;
+  color: white;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #0096c7;
+}
+
+.section {
+  padding: 3rem 0;
+}
+
+/* ===== Destinations ===== */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 1rem 1.25rem 1.5rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card h3 {
+  color: #023e8a;
+  margin: 0 0 0.5rem;
+}
+
+.card .price {
+  font-weight: 600;
+  color: #0077b6;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Testimonials ===== */
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.testimonial {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.testimonial:hover {
+  transform: translateY(-6px);
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: #90e0ef;
+  color: #03045e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0 auto 1rem;
+}
+
+
+.testimonial p {
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 0.75rem;
+}
+
+.testimonial span {
+  color: #0077b6;
+  font-weight: 600;
+}
+
+/* ===== Search Form ===== */
+.search-form {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.search-form label {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.search-form input,
+.search-form select {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+  transition: border 0.3s;
+}
+
+.search-form input:focus,
+.search-form select:focus {
+  outline: none;
+  border-color: #00b4d8;
+}
+
+.search-form button {
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+/* ===== Footer ===== */
+.main-footer {
+  background-color: #03045e;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  margin-top: 3rem;
+}
+
+/* ---- Form Advanced States ---- */
+.search-form input:focus,
+.search-form select:focus {
+  border-color: #00b4d8;
+  outline: none;
+  box-shadow: 0 0 4px rgba(0,180,216,0.4);
+}
+
+/* valid field */
+.search-form input:valid:not([type="checkbox"]),
+.search-form select:valid {
+  border-color: #38b000;
+}
+
+/* invalid field */
+.search-form input:invalid:not(:placeholder-shown),
+.search-form select:invalid {
+  border-color: #d62828;
+}
+
+.newsletter label {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.newsletter input[type="checkbox"] {
+  accent-color: #00b4d8;
+}
